@@ -31,6 +31,7 @@
               "statistika-kanala/reklamnye-posty",
               "statistika-kanala/upominaniya",
               "statistika-kanala/vse-posty",
+              "statistika-kanala/korotko-o-kanale",
               "statistika-kanala/istoriya-opisanii",
               "statistika-kanala/istoriya-nazvanii",
               "statistika-kanala/istoriya-ssylok",
@@ -53,7 +54,9 @@
               "analitika-kanala/kategorii",
               "analitika-kanala/upominaniya-kanala-i-raskhody",
               "analitika-kanala/pokhozhie-kanaly",
-              "analitika-kanala/priglasitelnye-ssylki"
+              "analitika-kanala/priglasitelnye-ssylki",
+              "analitika-kanala/istorii",
+              "analitika-kanala/kanal-max"
             ]
           },
           {
@@ -93,14 +96,17 @@
               "drugie-instrumenty-analitiki/bot-analitiki-kanalov",
               "drugie-instrumenty-analitiki/telegram-bot-dlya-chatov",
               "drugie-instrumenty-analitiki/avtoprinyatie-zayavok",
+              "drugie-instrumenty-analitiki/api-i-mcp",
               "drugie-instrumenty-analitiki/metki-o-moshennichestve-i-nakrutke",
-              "drugie-instrumenty-analitiki/kak-pozhalovatsya-na-nakrutku"
+              "drugie-instrumenty-analitiki/kak-pozhalovatsya-na-nakrutku",
+              "drugie-instrumenty-analitiki/blog"
             ]
           },
           {
             "group": "Профиль",
             "pages": [
               "drugie-instrumenty-analitiki/profil",
+              "profil/vkhod-i-registraciya",
               "profil/nastroiki",
               "profil/referalnaya-sistema",
               "profil/vyplaty",
